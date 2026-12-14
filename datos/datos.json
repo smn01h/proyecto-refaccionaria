@@ -1,0 +1,66 @@
+[
+  {
+    "id":1,
+    "nombre":"Balatas delanteras cerámicas",
+    "sistema":"Frenos",
+    "descripcion":"Juego de cuatro piezas para auto compacto.",
+    "precio":680.00,
+    "existencias":12
+  },
+  {
+    "id":2,
+    "nombre":"Disco de freno ventilado",
+    "sistema":"Frenos",
+    "descripcion":"Disco de 256 mm, se vende por pieza.",
+    "precio":540.00,
+    "existencias":6
+  },
+  {
+    "id":3,
+    "nombre":"Líquido de frenos DOT 4",
+    "sistema":"Frenos",
+    "descripcion":"Botella de 350 ml.",
+    "precio":120.00,
+    "existencias":30
+  },
+  {
+    "id":4,
+    "nombre":"Amortiguador delantero",
+    "sistema":"Suspensión",
+    "descripcion":"Amortiguador de gas para lado izquierdo o derecho.",
+    "precio":950.00,
+    "existencias":4
+  },
+  {
+    "id":5,
+    "nombre":"Rótula inferior",
+    "sistema":"Suspensión",
+    "descripcion":"Incluye tuerca y chaveta.",
+    "precio":310.00,
+    "existencias":0
+  },
+  {
+    "id":6,
+    "nombre":"Bujía de iridio",
+    "sistema":"Motor",
+    "descripcion":"Vida útil aproximada de 100 000 km.",
+    "precio":165.00,
+    "existencias":40
+  },
+  {
+    "id":7,
+    "nombre":"Filtro de aceite",
+    "sistema":"Motor",
+    "descripcion":"Compatible con motores de 1.6 litros.",
+    "precio":95.00,
+    "existencias":25
+  },
+  {
+    "id":8,
+    "nombre":"Kit de distribución",
+    "sistema":"Motor",
+    "descripcion":"Incluye banda y tensor.",
+    "precio":1450.00,
+    "existencias":3
+  }
+]
